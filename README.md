@@ -5,6 +5,7 @@
 ![C++](https://img.shields.io/badge/C++-20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 ![Dear ImGui](https://img.shields.io/badge/Dear_ImGui-UI-007ACC?style=for-the-badge)
+![GLFW](https://img.shields.io/badge/GLFW-Windowing-007ACC?style=for-the-badge)
 
 </div>
 
@@ -26,3 +27,4 @@ It is also intended to serve as a foundation for audio tools in a future custom 
 - CMake
 - miniaudio
 - Dear ImGui
+- GLFW
