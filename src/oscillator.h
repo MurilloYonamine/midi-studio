@@ -3,11 +3,11 @@
 
 #pragma once
 
-class Oscilator
+class Oscillator
 {
     public:
-        Oscilator(double frequency, double sampleRate, double amplitude);
-        ~Oscilator();
+        Oscillator(double frequency, double sampleRate, double amplitude);
+        ~Oscillator();
         
         double GetNextSample();
 

@@ -5,7 +5,7 @@
 #include <numbers>
 #include <cmath>
 
-Oscilator::Oscilator(double frequency, double sampleRate, double amplitude)
+Oscillator::Oscillator(double frequency, double sampleRate, double amplitude)
     : m_Frequency(frequency),
       m_SampleRate(sampleRate),
       m_Amplitude(amplitude),
@@ -14,7 +14,7 @@ Oscilator::Oscilator(double frequency, double sampleRate, double amplitude)
     m_PhaseIncrement = (2.0 * std::numbers::pi) / (sampleRate / frequency);
 }
 
-Oscilator::~Oscilator()
+Oscillator::~Oscillator()
 {
     m_Frequency = 0;
     m_SampleRate = 0;
@@ -23,7 +23,7 @@ Oscilator::~Oscilator()
     m_PhaseIncrement = 0;
 }
 
-double Oscilator::GetNextSample()
+double Oscillator::GetNextSample()
 {
     double sample = m_Amplitude * std::sin(m_Phase);
     m_Phase += m_PhaseIncrement;

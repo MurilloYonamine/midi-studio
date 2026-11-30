@@ -8,8 +8,8 @@
 
 int main()
 {
-    Oscilator oscilator1(1000.0, 8000.0, 1.0);
-    Oscilator oscilator2(2000.0, 8000.0, 0.5);
+    Oscillator oscilator1(1000.0, 8000.0, 1.0);
+    Oscillator oscilator2(2000.0, 8000.0, 0.5);
 
     for (std::size_t i = 0; i < 16; ++i)
     {
