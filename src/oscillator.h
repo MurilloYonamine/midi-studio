@@ -7,7 +7,6 @@ class Oscillator
 {
     public:
         Oscillator(double frequency, double sampleRate, double amplitude);
-        ~Oscillator();
         
         double GetNextSample();
 

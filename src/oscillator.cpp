@@ -14,15 +14,6 @@ Oscillator::Oscillator(double frequency, double sampleRate, double amplitude)
     m_PhaseIncrement = (2.0 * std::numbers::pi) / (sampleRate / frequency);
 }
 
-Oscillator::~Oscillator()
-{
-    m_Frequency = 0;
-    m_SampleRate = 0;
-    m_Amplitude = 0;
-    m_Phase = 0;
-    m_PhaseIncrement = 0;
-}
-
 double Oscillator::GetNextSample()
 {
     double sample = m_Amplitude * std::sin(m_Phase);
