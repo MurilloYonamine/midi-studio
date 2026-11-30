@@ -9,6 +9,9 @@ class Oscillator
         Oscillator(double frequency, double sampleRate, double amplitude);
         
         double GetNextSample();
+        double GetFrequency() const { return m_Frequency; }
+        double GetSampleRate() const { return m_SampleRate; }
+        double GetAmplitude() const { return m_Amplitude; }
 
     private:
         double m_Frequency = 0.0;
